@@ -1,0 +1,2 @@
+# 8b1b408e-875f-4658-872a-1c4d50539972-hero-3
+Hero section variant 3 for 8b1b408e-875f-4658-872a-1c4d50539972
